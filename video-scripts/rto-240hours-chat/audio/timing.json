@@ -1,0 +1,113 @@
+{
+  "total": 114.39,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I finally got my telework accommodation approved at CDC after fighting for it since 2024. But there's a catch.",
+      "audio_dur": 7.45,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What kind of catch? You said it was approved.",
+      "audio_dur": 2.33,
+      "typing_start": 9.15,
+      "msg_start": 10.15
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "The approval says telework up to 240 hours. CDC is interpreting that as a total pool, not an ongoing schedule. At four telework days per pay period, that runs out in three months.",
+      "audio_dur": 11.18,
+      "typing_start": 12.98,
+      "msg_start": 13.98
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait, so they approved a hybrid schedule but put a lifetime cap on the hours? That defeats the whole purpose.",
+      "audio_dur": 6.46,
+      "typing_start": 25.66,
+      "msg_start": 26.66
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Exactly. We went through the interactive process, reached a compromise of four telework days per pay period, and it took two years to get an Assistant Secretary to sign off.",
+      "audio_dur": 9.66,
+      "typing_start": 33.62,
+      "msg_start": 34.62
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Two years? And now they're saying the accommodation expires after three months of use?",
+      "audio_dur": 4.57,
+      "typing_start": 44.78,
+      "msg_start": 45.78
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's what leadership is claiming. I don't know if it's a drafting error, an administrative limit that needs renewal, or if they did it intentionally.",
+      "audio_dur": 7.55,
+      "typing_start": 50.85,
+      "msg_start": 51.85
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "This is a huge issue. The interactive process led to a recurring hybrid schedule. A 240-hour cap turns that into a temporary benefit. Those are two completely different things.",
+      "audio_dur": 12.35,
+      "typing_start": 59.9,
+      "msg_start": 60.9
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My medical condition isn't going away in three months. The accommodation needs to be ongoing.",
+      "audio_dur": 5.29,
+      "typing_start": 73.75,
+      "msg_start": 74.75
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You need to get clarification in writing. Ask whether the 240 hours was meant to be a cap or a renewal period. And compare it to what was discussed during the interactive process.",
+      "audio_dur": 11.78,
+      "typing_start": 80.54,
+      "msg_start": 81.54
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I feel like I won the battle but I'm about to lose the war.",
+      "audio_dur": 3.2,
+      "typing_start": 93.82,
+      "msg_start": 94.82
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Don't let ambiguous language undo two years of fighting. Get the approval language reviewed by an attorney or your union. The intent of the interactive process matters. And please subscribe for more.",
+      "audio_dur": 12.37,
+      "typing_start": 98.52,
+      "msg_start": 99.52
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "total": 69.86,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I reported concerns about DOGE overreach in my agency. Now I'm being targeted.",
+      "audio_dur": 4.91,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What kind of targeting are you seeing?",
+      "audio_dur": 1.79,
+      "typing_start": 6.61,
+      "msg_start": 7.61
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Suddenly I'm on a performance improvement plan. My supervisor has been reassigned. And I'm being excluded from meetings I used to lead.",
+      "audio_dur": 7.74,
+      "typing_start": 9.9,
+      "msg_start": 10.9
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's a textbook retaliation pattern. The timing matters. How soon after your report did these changes start?",
+      "audio_dur": 6.51,
+      "typing_start": 19.14,
+      "msg_start": 20.14
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Within two weeks. Before my report, I had outstanding performance reviews for three straight years.",
+      "audio_dur": 5.29,
+      "typing_start": 27.15,
+      "msg_start": 28.15
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Three years of outstanding reviews followed by a PIP two weeks after a whistleblower report? That's not coincidence. That's retaliation.",
+      "audio_dur": 8.85,
+      "typing_start": 33.94,
+      "msg_start": 34.94
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm scared. What do I do?",
+      "audio_dur": 1.75,
+      "typing_start": 44.29,
+      "msg_start": 45.29
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Document everything with dates and witnesses. File a complaint with the Office of Special Counsel. And get a federal whistleblower attorney. You are protected by law. Retaliation against whistleblowers is illegal and the timeline you're describing is exactly what investigators look for. Subscribe for more.",
+      "audio_dur": 18.82,
+      "typing_start": 47.54,
+      "msg_start": 48.54
+    }
+  ]
+}

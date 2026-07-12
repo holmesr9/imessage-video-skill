@@ -1,0 +1,149 @@
+{
+  "total": 124.44,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My reasonable accommodation request got denied again. I don't understand. I submitted everything my doctor wrote.",
+      "audio_dur": 6.36,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Again? This is the third denial, right? What reason did they give this time?",
+      "audio_dur": 4.39,
+      "typing_start": 8.06,
+      "msg_start": 9.06
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Insufficient documentation. My doctor sent a four page letter explaining my condition. They say it's not enough.",
+      "audio_dur": 6.59,
+      "typing_start": 13.95,
+      "msg_start": 14.95
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You were hired under Schedule A because of your disability. They brought you in knowing your needs. This doesn't make sense.",
+      "audio_dur": 6.36,
+      "typing_start": 22.04,
+      "msg_start": 23.04
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "With RTO in full effect, supervisors are ignoring accommodations. My whole team got ordered back five days a week with no exceptions.",
+      "audio_dur": 8.15,
+      "typing_start": 29.9,
+      "msg_start": 30.9
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "The executive order exempted people with disabilities from the RTO mandate. Have you cited that to HR?",
+      "audio_dur": 6.85,
+      "typing_start": 39.55,
+      "msg_start": 40.55
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Three times. They keep saying my role doesn't qualify for an exception. It's like talking to a wall.",
+      "audio_dur": 5.42,
+      "typing_start": 47.9,
+      "msg_start": 48.9
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "This is illegal. You need to file an EEOC complaint immediately.",
+      "audio_dur": 3.52,
+      "typing_start": 54.82,
+      "msg_start": 55.82
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I know. But I'm worried it won't matter. My supervisor basically told me my position is under review.",
+      "audio_dur": 5.57,
+      "typing_start": 59.84,
+      "msg_start": 60.84
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Under review how? How much time is left on your probationary period?",
+      "audio_dur": 4.07,
+      "typing_start": 66.91,
+      "msg_start": 67.91
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Four weeks. They can fire me without any reason right now. I think they're just going to wait me out.",
+      "audio_dur": 4.97,
+      "typing_start": 72.48,
+      "msg_start": 73.48
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Then you need to move faster. File the EEOC complaint this week. Get a federal employment attorney on the phone today.",
+      "audio_dur": 6.66,
+      "typing_start": 78.95,
+      "msg_start": 79.95
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I have an appointment Thursday. I just never thought this would happen to me. The federal government was supposed to be the safe option.",
+      "audio_dur": 6.72,
+      "typing_start": 87.11,
+      "msg_start": 88.11
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What they're doing is retaliation. Denying accommodation and then forcing you out is a pattern and courts are noticing.",
+      "audio_dur": 7.42,
+      "typing_start": 95.33,
+      "msg_start": 96.33
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I keep thinking about all the other Schedule A employees who lost their jobs last year. I feel like I'm next and I don't know how to stop it.",
+      "audio_dur": 7.19,
+      "typing_start": 104.25,
+      "msg_start": 105.25
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You're not alone in this. Go to that appointment Thursday. Keep documenting everything. And subscribe below for more stories like this.",
+      "audio_dur": 8.0,
+      "typing_start": 112.94,
+      "msg_start": 113.94
+    }
+  ]
+}

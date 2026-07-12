@@ -1,0 +1,77 @@
+{
+  "total": 69.89,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "HHS just cut 10,000 workers through a reduction in force. And now there's a class action lawsuit.",
+      "audio_dur": 6.89,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "The lawsuit claims they fired people based on incorrect internal personnel records.",
+      "audio_dur": 4.76,
+      "typing_start": 8.59,
+      "msg_start": 9.59
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Incorrect records? So people lost their jobs because of bad data?",
+      "audio_dur": 3.73,
+      "typing_start": 14.85,
+      "msg_start": 15.85
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's exactly what the lawsuit alleges. Wrong performance ratings, wrong position classifications, wrong retention scores. The RIF decisions were based on information that was simply wrong.",
+      "audio_dur": 12.22,
+      "typing_start": 20.08,
+      "msg_start": 21.08
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "How do you fire 10,000 people and not even check if the records are accurate?",
+      "audio_dur": 4.99,
+      "typing_start": 33.8,
+      "msg_start": 34.8
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "The lawsuit also claims that DOGE was involved in the process and that federal privacy laws were violated in how personnel records were handled.",
+      "audio_dur": 8.66,
+      "typing_start": 40.29,
+      "msg_start": 41.29
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So they shared employee records with DOGE without authorization?",
+      "audio_dur": 3.54,
+      "typing_start": 50.45,
+      "msg_start": 51.45
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's the allegation. If true, it violates the Privacy Act. This is one of the biggest federal employment lawsuits in recent memory. Subscribe for updates on this case.",
+      "audio_dur": 10.9,
+      "typing_start": 55.49,
+      "msg_start": 56.49
+    }
+  ]
+}

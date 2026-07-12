@@ -133,8 +133,11 @@ Generate with `build.py`. Key rules:
 - **Typing dots**: `tl.set` visibility on + bounce `tl.to(y:-8,yoyo,repeat)` + `tl.set` off.
 
 ### Step 5 — Reddit-story style (light mode)
-- Background white `#fff`. Header: centered bold title (e.g. "Reddit Stories") + back chevron
-  `‹` left + menu `⋯` right, light bottom border.
+- Background white `#fff`. Header: two-line nav bar (height 160px) — top line is the brand
+  name **"Reddit Stories"** (font 36px bold), bottom line is the **story subtitle** (font 24px,
+  color `#8E8E93`, centered, padding 0 120px to avoid the back/menu buttons). Back chevron `‹`
+  left + menu `⋯` right, light bottom border. Chat area starts at `top:260px`, height 1500px.
+  `.nav-subtitle` must be provided per-video — never use a generic placeholder.
 - Received bubble `#E9E9EB` black text + a 56px avatar circle (gradient, initial) on the left;
   sender name above in small gray `#8E8E93`.
 - Sent bubble `#007AFF` white text, sender name above-right, no avatar.
@@ -185,7 +188,7 @@ After rendering, ask the user if they want to post. If yes:
 |------------|------------|----------------------------------------|
 | TikTok     | `8027`     | privacyLevel, disabled*, isBrandedContent, isYourBrand, isAiGenerated=true |
 | Instagram  | `6358`     | mediaType="reel", shareToFeed=true     |
-| YouTube    | `32239`    | title (required), privacyStatus="public", shouldNotifySubscribers=true, containsSyntheticMedia=true |
+| YouTube    | `41543`    | title (required), privacyStatus="public", shouldNotifySubscribers=true, containsSyntheticMedia=true, isMadeForKids=false. Channel: Fed Life Unfiltered (@fedlifeunfiltered). Playlists: PLJntGCWrn_xQ (OWCP), PLC4pZnXR7Z4A (Retirement), PLGOwx7ahLkqo (Telework/RTO), PLXlVIahWTJ70 (Whistleblower), PLPEEXx1zicYQ (All Stories) |
 | Facebook   | `4660`     | pageId="711200048738086" (REQUIRED), mediaType="reel" |
 | LinkedIn   | `16783`    | pageId="108458804"                     |
 

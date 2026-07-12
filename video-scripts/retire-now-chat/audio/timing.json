@@ -1,0 +1,149 @@
+{
+  "total": 128.03,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm 63 with 8 years of federal service. I started late in my career and I'm getting fed up. Should I just retire now?",
+      "audio_dur": 6.87,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Before you decide, do you know what happens if you hit 10 years?",
+      "audio_dur": 3.39,
+      "typing_start": 8.57,
+      "msg_start": 9.57
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Not really. I know more years means a bigger annuity, but is there something specific about 10?",
+      "audio_dur": 4.71,
+      "typing_start": 13.46,
+      "msg_start": 14.46
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes! 10 years is the magic number for FERS. With less than 10, you don't qualify for a deferred retirement annuity if you leave before your minimum retirement age.",
+      "audio_dur": 10.24,
+      "typing_start": 19.67,
+      "msg_start": 20.67
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Wait, so if I leave now with 8 years I get nothing?",
+      "audio_dur": 2.92,
+      "typing_start": 31.41,
+      "msg_start": 32.41
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Not nothing, but you'd only get a refund of your retirement contributions. You'd lose the government's matching portion and the annuity entirely.",
+      "audio_dur": 8.7,
+      "typing_start": 35.83,
+      "msg_start": 36.83
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That sounds like a big deal. What do I get if I make it to 10?",
+      "audio_dur": 3.33,
+      "typing_start": 46.03,
+      "msg_start": 47.03
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "At 10 years and age 62 or older, you qualify for an immediate unreduced FERS annuity. That's a monthly check for the rest of your life.",
+      "audio_dur": 8.41,
+      "typing_start": 50.86,
+      "msg_start": 51.86
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "A monthly check for life? How much are we talking?",
+      "audio_dur": 2.77,
+      "typing_start": 60.77,
+      "msg_start": 61.77
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Under FERS it's one percent times your high-three average salary times your years of service. So 10 years at say 80 thousand would be about 800 dollars a month.",
+      "audio_dur": 10.35,
+      "typing_start": 65.04,
+      "msg_start": 66.04
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "800 a month isn't huge but that adds up over 20 plus years of retirement.",
+      "audio_dur": 4.52,
+      "typing_start": 76.89,
+      "msg_start": 77.89
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly. And there's more. At 10 years you also qualify to keep your Federal Employee Health Benefits into retirement. That alone is worth thousands a year.",
+      "audio_dur": 9.86,
+      "typing_start": 82.91,
+      "msg_start": 83.91
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I can keep my health insurance? That's actually a huge deal.",
+      "audio_dur": 3.16,
+      "typing_start": 94.27,
+      "msg_start": 95.27
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "It really is. The government keeps paying their share of the premium. Without it you'd be buying insurance on the open market until Medicare kicks in.",
+      "audio_dur": 8.79,
+      "typing_start": 98.93,
+      "msg_start": 99.93
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "OK you're convincing me. Two more years of frustration might be worth it.",
+      "audio_dur": 3.8,
+      "typing_start": 109.22,
+      "msg_start": 110.22
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Think of it this way. Two years of patience could mean a lifetime pension plus health coverage. That's a pretty good trade. And please subscribe for more retirement tips!",
+      "audio_dur": 10.01,
+      "typing_start": 114.52,
+      "msg_start": 115.52
+    }
+  ]
+}

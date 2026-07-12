@@ -1,0 +1,95 @@
+{
+  "total": 82.23,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My telework accommodation was approved last summer. Then two weeks later they rescinded it.",
+      "audio_dur": 4.8,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait, they took it back? On what grounds?",
+      "audio_dur": 2.2,
+      "typing_start": 6.5,
+      "msg_start": 7.5
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They said it was because of Trump's return to office memo. But that memo was already in effect when they approved me.",
+      "audio_dur": 5.91,
+      "typing_start": 10.2,
+      "msg_start": 11.2
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That makes no sense. If the memo was already active when they approved it, the memo isn't new information. What changed?",
+      "audio_dur": 7.1,
+      "typing_start": 17.61,
+      "msg_start": 18.61
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Nothing changed. My medical condition is the same. My job duties are the same. They just decided to reverse course.",
+      "audio_dur": 6.31,
+      "typing_start": 26.21,
+      "msg_start": 27.21
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That sounds like retaliation disguised as policy compliance. Did you appeal?",
+      "audio_dur": 4.65,
+      "typing_start": 34.02,
+      "msg_start": 35.02
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I appealed but I've been working full time in the office since November. My condition is getting worse.",
+      "audio_dur": 5.5,
+      "typing_start": 40.17,
+      "msg_start": 41.17
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Document everything. The approval, the rescission, the dates, and your worsening symptoms. An accommodation that was granted and then revoked without a legitimate change in circumstances is a strong EEO case.",
+      "audio_dur": 13.5,
+      "typing_start": 47.17,
+      "msg_start": 48.17
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I just want to do my job without destroying my health.",
+      "audio_dur": 3.05,
+      "typing_start": 62.17,
+      "msg_start": 63.17
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You have rights. File an EEO complaint and get a disability rights attorney. The timeline of approval then rescission tells the whole story. Subscribe for more federal employee rights content.",
+      "audio_dur": 12.01,
+      "typing_start": 66.72,
+      "msg_start": 67.72
+    }
+  ]
+}

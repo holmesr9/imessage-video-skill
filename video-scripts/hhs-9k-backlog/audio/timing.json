@@ -1,0 +1,77 @@
+{
+  "total": 72.91,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I submitted my reasonable accommodation request months ago. HHS still hasn't responded.",
+      "audio_dur": 5.5,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You're not alone. HHS has over 9,000 pending accommodation requests right now.",
+      "audio_dur": 6.72,
+      "typing_start": 7.2,
+      "msg_start": 8.2
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Nine thousand? How is that even possible?",
+      "audio_dur": 2.5,
+      "typing_start": 15.42,
+      "msg_start": 16.42
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "The return to office mandate created a flood of requests and the agencies don't have enough staff to process them. CDC just had to ease their telework restrictions because the backlog got so bad.",
+      "audio_dur": 12.12,
+      "typing_start": 19.42,
+      "msg_start": 20.42
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So people with disabilities are just stuck waiting while being forced into the office?",
+      "audio_dur": 4.27,
+      "typing_start": 33.04,
+      "msg_start": 34.04
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly. And the law says agencies must engage in the interactive process in a timely manner. Months of silence is not timely.",
+      "audio_dur": 8.49,
+      "typing_start": 38.81,
+      "msg_start": 39.81
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "What can I do while I wait?",
+      "audio_dur": 1.77,
+      "typing_start": 48.8,
+      "msg_start": 49.8
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Request interim accommodations while your case is pending. Document every day you report to the office and how it affects your condition. And if the delay is causing harm, file an EEO complaint for failure to accommodate. The backlog is not an excuse. Subscribe for more.",
+      "audio_dur": 17.34,
+      "typing_start": 52.07,
+      "msg_start": 53.07
+    }
+  ]
+}

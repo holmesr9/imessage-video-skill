@@ -1,0 +1,149 @@
+{
+  "total": 124.17,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Jen HELP! My agency just said they're canceling my telework accommodation because of the RTO mandate \ud83d\ude30",
+      "audio_dur": 7.3,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait what?? That doesn't sound right - you've had that accommodation for your chronic condition for years!",
+      "audio_dur": 5.18,
+      "typing_start": 9.0,
+      "msg_start": 10.0
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I know! I've been working from home successfully for 2 years and now they're saying the mandate overrides everything.",
+      "audio_dur": 5.82,
+      "typing_start": 15.68,
+      "msg_start": 16.68
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Actually the EEOC just released guidance about this exact situation. Agencies can't automatically cancel accommodations just because of RTO policies!",
+      "audio_dur": 10.47,
+      "typing_start": 23.0,
+      "msg_start": 24.0
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Are you serious? They made it sound like they had no choice.",
+      "audio_dur": 3.03,
+      "typing_start": 34.97,
+      "msg_start": 35.97
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Nope! The EEOC was very clear - they have to do individualized assessments for each person's situation.",
+      "audio_dur": 6.12,
+      "typing_start": 39.5,
+      "msg_start": 40.5
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So they can't just do a blanket cancellation of all telework accommodations?",
+      "audio_dur": 4.18,
+      "typing_start": 47.12,
+      "msg_start": 48.12
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly! They can re-evaluate existing accommodations but they have to follow proper procedures and consider if it's still reasonable.",
+      "audio_dur": 8.32,
+      "typing_start": 52.8,
+      "msg_start": 53.8
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "What does that mean for my situation though? I still need the accommodation just as much as before.",
+      "audio_dur": 5.42,
+      "typing_start": 62.62,
+      "msg_start": 63.62
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "They have to look at YOUR specific disability needs and job functions individually. Not just say 'RTO means no more accommodations.'",
+      "audio_dur": 8.28,
+      "typing_start": 69.54,
+      "msg_start": 70.54
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "This is such a relief! I was literally thinking I'd have to quit because commuting is still impossible for me.",
+      "audio_dur": 5.65,
+      "typing_start": 79.32,
+      "msg_start": 80.32
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Don't quit! You have rights here and your agency needs to do a proper individual assessment of your case.",
+      "audio_dur": 5.74,
+      "typing_start": 86.47,
+      "msg_start": 87.47
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Should I just email HR and tell them about the EEOC guidance?",
+      "audio_dur": 3.54,
+      "typing_start": 93.71,
+      "msg_start": 94.71
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes, but document everything - your original accommodation request, their cancellation notice, all your communications about this.",
+      "audio_dur": 7.51,
+      "typing_start": 98.75,
+      "msg_start": 99.75
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Good thinking. What if they still refuse to follow the proper process?",
+      "audio_dur": 3.69,
+      "typing_start": 107.76,
+      "msg_start": 108.76
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Then contact your union rep if you have one, or file with your agency's EEO office. You've got solid ground to stand on!",
+      "audio_dur": 7.72,
+      "typing_start": 112.95,
+      "msg_start": 113.95
+    }
+  ]
+}

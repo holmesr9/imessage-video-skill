@@ -1,0 +1,149 @@
+{
+  "total": 123.62,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Jen, I submitted my telework accommodation request to Treasury 8 months ago and still nothing. My manager basically told me they're denying all telework requests now.",
+      "audio_dur": 9.56,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait, what?? That's completely illegal - they can't just blanket deny all accommodation requests!",
+      "audio_dur": 5.59,
+      "typing_start": 11.26,
+      "msg_start": 12.26
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's what I thought but I don't know what to do. My chronic condition makes commuting really difficult and I'm barely hanging on.",
+      "audio_dur": 6.44,
+      "typing_start": 18.35,
+      "msg_start": 19.35
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You're not alone - NTEU just filed a lawsuit because 15,500 fed workers are stuck in this same situation at Treasury and HHS.",
+      "audio_dur": 9.28,
+      "typing_start": 26.29,
+      "msg_start": 27.29
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Seriously? 15,500 people are waiting too?",
+      "audio_dur": 3.16,
+      "typing_start": 37.07,
+      "msg_start": 38.07
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes! 6,500 at Treasury, 9,000 at HHS - it's a massive backlog and the union says agencies are violating the Rehabilitation Act.",
+      "audio_dur": 11.31,
+      "typing_start": 41.73,
+      "msg_start": 42.73
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I feel like I have to choose between my health and keeping my job. This is so stressful.",
+      "audio_dur": 4.65,
+      "typing_start": 54.54,
+      "msg_start": 55.54
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's exactly what the lawsuit argues - disabled employees shouldn't have to make that choice.",
+      "audio_dur": 5.35,
+      "typing_start": 60.69,
+      "msg_start": 61.69
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "What are my rights here? Can they really just ignore my request indefinitely?",
+      "audio_dur": 4.07,
+      "typing_start": 67.54,
+      "msg_start": 68.54
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "No way! They're legally required to engage in an interactive process and provide accommodations unless there's undue hardship.",
+      "audio_dur": 7.83,
+      "typing_start": 73.11,
+      "msg_start": 74.11
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So what should I do while I wait for this lawsuit to play out?",
+      "audio_dur": 3.11,
+      "typing_start": 82.44,
+      "msg_start": 83.44
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Document everything - save emails, keep records of your condition, and consider filing an EEO complaint for the delay.",
+      "audio_dur": 7.23,
+      "typing_start": 87.05,
+      "msg_start": 88.05
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Should I reach out to the union about joining this case?",
+      "audio_dur": 2.86,
+      "typing_start": 95.78,
+      "msg_start": 96.78
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Absolutely! Contact NTEU - your situation could strengthen their case and get you connected to resources.",
+      "audio_dur": 6.38,
+      "typing_start": 100.14,
+      "msg_start": 101.14
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Thanks Jen, I thought I was going crazy thinking this wasn't normal.",
+      "audio_dur": 3.58,
+      "typing_start": 108.02,
+      "msg_start": 109.02
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You're definitely not crazy - what's happening to you and thousands of others is wrong and hopefully this lawsuit fixes it!",
+      "audio_dur": 7.02,
+      "typing_start": 113.1,
+      "msg_start": 114.1
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-07-09T18:26:58Z",
+  "youtube_api": {
+    "status": "auth_expired",
+    "quota_remaining_estimate": "unknown",
+    "resets_at": "midnight Pacific",
+    "action": "re_authorize",
+    "note": "Could not test quota — token refresh itself failed with invalid_grant before a quota-check call could be made. This is the direct YouTube Data API credential (youtube_token.json), not the Blotato YouTube connection. Blotato successfully published to YouTube twice in the last 24h, so scheduled video publishing is currently unaffected."
+  },
+  "fal_ai": {
+    "status": "check_failed",
+    "balance_usd": null,
+    "action": "verify_endpoint",
+    "note": "https://api.fal.ai/v1/billing/balance returned 404 Route not found (tried 2 alternate endpoints too, both 404). The billing API endpoint documented in this monitor script appears to be wrong or deprecated. Could not verify actual credit balance — treat as unknown, not confirmed low."
+  },
+  "blotato": {
+    "status": "ok",
+    "posts_last_24h": 2,
+    "posts_last_24h_by_platform": {
+      "youtube": 2,
+      "facebook": 2,
+      "instagram": 2,
+      "tiktok": 2,
+      "linkedin": 2
+    },
+    "failed_posts": [],
+    "action": "none"
+  },
+  "youtube_auth": {
+    "status": "expired",
+    "action": "CRITICAL_re_authorize",
+    "detail": "invalid_grant: Token has been expired or revoked. Matches the refresh_token in videos/youtube_token.json — likely a 7-day testing-mode OAuth token that lapsed. Robert must re-run the YouTube OAuth consent flow (see videos/youtube_auth.py) to get a new refresh_token."
+  },
+  "disk": {
+    "status": "ok",
+    "free_gb": 124.3,
+    "videos_dir_gb": 0.7,
+    "action": "none"
+  },
+  "overall": "RED",
+  "alerts": [
+    "CRITICAL: Direct YouTube Data API refresh token (videos/youtube_token.json) is expired/revoked (invalid_grant). Robert must re-authorize via videos/youtube_auth.py. Note: Blotato's YouTube publishing connection is separate and still working (2 posts published successfully in the last 24h).",
+    "fal.ai balance check endpoint (https://api.fal.ai/v1/billing/balance) returned 404 — could not verify credit balance this run. Endpoint may need updating in the monitor script."
+  ]
+}

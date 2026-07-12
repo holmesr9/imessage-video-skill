@@ -1,0 +1,77 @@
+{
+  "total": 77.75,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Did you see the new EEOC guidance on telework as a reasonable accommodation for federal employees?",
+      "audio_dur": 5.65,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes. It's a big deal. It specifically addresses what agencies can and cannot do when denying telework accommodations.",
+      "audio_dur": 7.4,
+      "typing_start": 7.35,
+      "msg_start": 8.35
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "What does it actually say?",
+      "audio_dur": 1.71,
+      "typing_start": 16.25,
+      "msg_start": 17.25
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "It says agencies must genuinely engage in the interactive process. They can't just issue blanket denials based on return to office policies. Each request must be individually assessed.",
+      "audio_dur": 11.97,
+      "typing_start": 19.46,
+      "msg_start": 20.46
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So the RTO mandate doesn't automatically override accommodation requests?",
+      "audio_dur": 4.39,
+      "typing_start": 32.93,
+      "msg_start": 33.93
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly. The ADA and the Rehabilitation Act still apply. An executive order about returning to the office does not eliminate an agency's obligation to provide reasonable accommodations.",
+      "audio_dur": 12.42,
+      "typing_start": 38.82,
+      "msg_start": 39.82
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "A lot of people I know got denied with no explanation and no interactive process.",
+      "audio_dur": 4.71,
+      "typing_start": 52.74,
+      "msg_start": 53.74
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's exactly what the guidance is trying to fix. If your agency denied your accommodation without engaging in the interactive process, you have grounds for an EEO complaint. The EEOC just handed you the framework to challenge it. Subscribe for more.",
+      "audio_dur": 15.3,
+      "typing_start": 58.95,
+      "msg_start": 59.95
+    }
+  ]
+}

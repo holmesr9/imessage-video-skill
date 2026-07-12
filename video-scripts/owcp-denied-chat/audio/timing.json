@@ -1,0 +1,149 @@
+{
+  "total": 142.3,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My federal workers comp claim just got denied. I don't even understand why.",
+      "audio_dur": 4.01,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Was it for a degenerative condition? Because that's one of the biggest traps right now.",
+      "audio_dur": 4.91,
+      "typing_start": 5.71,
+      "msg_start": 6.71
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yeah, they said my back condition was degenerative and not work related. But it got way worse because of my job.",
+      "audio_dur": 6.44,
+      "typing_start": 12.12,
+      "msg_start": 13.12
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's exactly the problem. The law says a work related aggravation of a pre-existing condition is compensable. But OWCP keeps skipping that legal standard.",
+      "audio_dur": 9.88,
+      "typing_start": 20.06,
+      "msg_start": 21.06
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So they can't just deny it because it's degenerative?",
+      "audio_dur": 2.99,
+      "typing_start": 31.44,
+      "msg_start": 32.44
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "No! If your work made it worse, that counts. But claims examiners are so buried right now they're processing files instead of actually adjudicating them.",
+      "audio_dur": 9.24,
+      "typing_start": 35.93,
+      "msg_start": 36.93
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That explains the denial letter. It was all boilerplate language that didn't even mention what my doctor said.",
+      "audio_dur": 5.89,
+      "typing_start": 46.67,
+      "msg_start": 47.67
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's a huge red flag. If the denial doesn't address your treating physician's actual findings, it's legally insufficient.",
+      "audio_dur": 7.23,
+      "typing_start": 54.06,
+      "msg_start": 55.06
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They also sent me to a second opinion doctor who barely examined me and gave me a lower impairment rating.",
+      "audio_dur": 5.65,
+      "typing_start": 62.79,
+      "msg_start": 63.79
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Classic. OWCP leans heavily on those second opinion doctors and the district medical advisor. Meanwhile your treating physician's well-rationalized opinion gets ignored.",
+      "audio_dur": 10.79,
+      "typing_start": 69.94,
+      "msg_start": 70.94
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "And now they're trying to push me into vocational rehab even though I just had surgery.",
+      "audio_dur": 4.69,
+      "typing_start": 82.23,
+      "msg_start": 83.23
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's one of the biggest systemic failures. They refer people to vocational rehab before accepting additional conditions, before upgrading post-surgical status, and before updating medical evidence.",
+      "audio_dur": 12.69,
+      "typing_start": 88.42,
+      "msg_start": 89.42
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So what should I do to protect myself?",
+      "audio_dur": 2.18,
+      "typing_start": 102.61,
+      "msg_start": 103.61
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Document everything. Watch for those red flags. No development letter before a denial, ignored evidence windows, and selective use of medical reports. Those are all grounds to challenge the decision.",
+      "audio_dur": 13.14,
+      "typing_start": 106.29,
+      "msg_start": 107.29
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "This is so frustrating. I did everything right and still got denied.",
+      "audio_dur": 3.61,
+      "typing_start": 120.93,
+      "msg_start": 121.93
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You're not alone. Most examiners are good people but overwhelmed. The system has structural shortcuts that lead to bad decisions. Know your rights and fight back. And please subscribe for more tips like this.",
+      "audio_dur": 12.76,
+      "typing_start": 126.04,
+      "msg_start": 127.04
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "total": 123.91,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Did you hear about these new OPM changes? My supervisor keeps making comments about how it'll be easier to \"clean house\" soon.",
+      "audio_dur": 7.32,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yeah, it's pretty concerning. They want to replace the Douglas factors with something way more subjective.",
+      "audio_dur": 5.99,
+      "typing_start": 9.02,
+      "msg_start": 10.02
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "What are Douglas factors? I keep hearing that term but don't really know what it means.",
+      "audio_dur": 4.1,
+      "typing_start": 16.51,
+      "msg_start": 17.51
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "They're specific criteria agencies have to consider before disciplining or firing someone - like your past record, severity of the issue, consistency with other cases.",
+      "audio_dur": 10.54,
+      "typing_start": 22.11,
+      "msg_start": 23.11
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So right now there are actual rules they have to follow? That makes me feel a little better about my job security.",
+      "audio_dur": 5.91,
+      "typing_start": 34.15,
+      "msg_start": 35.15
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly, but OPM wants to change it to \"totality of circumstances\" which basically means supervisors get way more discretion.",
+      "audio_dur": 8.49,
+      "typing_start": 41.56,
+      "msg_start": 42.56
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That sounds terrifying. What about performance improvement plans?",
+      "audio_dur": 3.5,
+      "typing_start": 51.55,
+      "msg_start": 52.55
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "They want to cap those at just 30 days instead of the usual 90-120. Way less time to actually improve.",
+      "audio_dur": 7.59,
+      "typing_start": 56.55,
+      "msg_start": 57.55
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "30 days?? That's barely enough time to figure out what you're doing wrong, let alone fix it.",
+      "audio_dur": 4.46,
+      "typing_start": 65.64,
+      "msg_start": 66.64
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Right? And without the Douglas factors, it'll be much harder to challenge unfair disciplinary actions.",
+      "audio_dur": 5.72,
+      "typing_start": 71.6,
+      "msg_start": 72.6
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Is this definitely happening or just a proposal? Please tell me we can fight this somehow.",
+      "audio_dur": 4.71,
+      "typing_start": 78.82,
+      "msg_start": 79.82
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "It's still just a proposal, but the unions are already mobilizing. You should definitely get involved with yours if you aren't already.",
+      "audio_dur": 7.66,
+      "typing_start": 85.03,
+      "msg_start": 86.03
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm not in the union yet but this might be the push I needed. What else can I do?",
+      "audio_dur": 4.25,
+      "typing_start": 94.19,
+      "msg_start": 95.19
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Document everything with your supervisor, keep records of your performance, and stay informed about the proposal's progress.",
+      "audio_dur": 6.95,
+      "typing_start": 99.94,
+      "msg_start": 100.94
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Good point about documentation. I've been too trusting that everything would work out fairly.",
+      "audio_dur": 4.8,
+      "typing_start": 108.39,
+      "msg_start": 109.39
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Unfortunately we might not be able to rely on that much longer. Better to be prepared than sorry.",
+      "audio_dur": 5.72,
+      "typing_start": 114.69,
+      "msg_start": 115.69
+    }
+  ]
+}

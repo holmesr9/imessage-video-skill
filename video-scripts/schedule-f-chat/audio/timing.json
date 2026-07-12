@@ -1,0 +1,185 @@
+{
+  "total": 115.9,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Did you see the executive order that just dropped?",
+      "audio_dur": 2.73,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Which one? There's been like five this month.",
+      "audio_dur": 2.22,
+      "typing_start": 4.43,
+      "msg_start": 5.43
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "The Schedule Policy Career one. They just reclassified 8,000 federal workers as at-will employees.",
+      "audio_dur": 6.78,
+      "typing_start": 8.15,
+      "msg_start": 9.15
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait, 8,000? Are those all GS-15s?",
+      "audio_dur": 3.9,
+      "typing_start": 16.43,
+      "msg_start": 17.43
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Mostly GS-15 and senior level. Anyone in a quote unquote policy influencing role.",
+      "audio_dur": 5.44,
+      "typing_start": 21.83,
+      "msg_start": 22.83
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "So basically they can be fired for any reason now?",
+      "audio_dur": 2.9,
+      "typing_start": 28.77,
+      "msg_start": 29.77
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Pretty much. No performance improvement plan, no advance notice, no MSPB appeal. Just gone.",
+      "audio_dur": 5.7,
+      "typing_start": 33.17,
+      "msg_start": 34.17
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's insane. Isn't that the old Schedule F from the first term?",
+      "audio_dur": 3.73,
+      "typing_start": 40.37,
+      "msg_start": 41.37
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Same thing, new name. Biden rolled it back, now it's back again as Schedule Policy Career.",
+      "audio_dur": 4.93,
+      "typing_start": 45.6,
+      "msg_start": 46.6
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "People on Reddit are losing their minds about this.",
+      "audio_dur": 2.75,
+      "typing_start": 52.03,
+      "msg_start": 53.03
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yeah, r/FederalEmployee is on fire right now. Everyone's asking if they should start job hunting.",
+      "audio_dur": 5.93,
+      "typing_start": 56.28,
+      "msg_start": 57.28
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Can they even do this legally? Like, what about due process?",
+      "audio_dur": 3.35,
+      "typing_start": 63.71,
+      "msg_start": 64.71
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Federal worker advocates already filed legal challenges. But the order is live right now.",
+      "audio_dur": 5.38,
+      "typing_start": 68.56,
+      "msg_start": 69.56
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "And this is on top of the return to office mandate? Five days a week?",
+      "audio_dur": 3.88,
+      "typing_start": 75.44,
+      "msg_start": 76.44
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yep. Ninety percent of the workforce is already back full time. And now this.",
+      "audio_dur": 4.03,
+      "typing_start": 80.82,
+      "msg_start": 81.82
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "So if you're a GS-15 who pushed back on RTO, you could literally be fired with no appeal.",
+      "audio_dur": 5.89,
+      "typing_start": 86.35,
+      "msg_start": 87.35
+    },
+    {
+      "id": "msg17",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's exactly what people are saying. DOGE wanted voluntary attrition. This is the stick.",
+      "audio_dur": 4.67,
+      "typing_start": 93.74,
+      "msg_start": 94.74
+    },
+    {
+      "id": "msg18",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wow. This is a whole different federal government now.",
+      "audio_dur": 2.73,
+      "typing_start": 99.91,
+      "msg_start": 100.91
+    },
+    {
+      "id": "msg19",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "It really is. If you're a fed, you need to pay attention to this.",
+      "audio_dur": 3.07,
+      "typing_start": 104.14,
+      "msg_start": 105.14
+    },
+    {
+      "id": "msg20",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Subscribing to everything federal right now. Thanks for the heads up.",
+      "audio_dur": 3.71,
+      "typing_start": 108.71,
+      "msg_start": 109.71
+    }
+  ]
+}

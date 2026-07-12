@@ -1,0 +1,167 @@
+{
+  "total": 121.19,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "It's been 8 months since I blew the whistle. I'm starting to snap.",
+      "audio_dur": 3.41,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "8 months? That's insane. What's going on?",
+      "audio_dur": 2.45,
+      "typing_start": 5.11,
+      "msg_start": 6.11
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I have to go to work every day and interact with people I know committed crimes. Crimes that hurt people. And I have to pretend everything is fine.",
+      "audio_dur": 8.02,
+      "typing_start": 9.06,
+      "msg_start": 10.06
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That sounds absolutely brutal. How are you holding up?",
+      "audio_dur": 3.07,
+      "typing_start": 18.58,
+      "msg_start": 19.58
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm not. I got counseled for acting unprofessional. But the only reason I snapped is because I'm breaking inside.",
+      "audio_dur": 6.4,
+      "typing_start": 23.15,
+      "msg_start": 24.15
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's not who you are though. You know that right?",
+      "audio_dur": 2.28,
+      "typing_start": 31.05,
+      "msg_start": 32.05
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I know. I know better. This is just the hardest endurance test I've ever been through.",
+      "audio_dur": 4.42,
+      "typing_start": 34.83,
+      "msg_start": 35.83
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Have you talked to anyone? Like a therapist?",
+      "audio_dur": 2.39,
+      "typing_start": 40.75,
+      "msg_start": 41.75
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yeah I see my therapist on Wednesday. The first couple months were rough. Then I felt okay. But this last month has been really bad.",
+      "audio_dur": 7.13,
+      "typing_start": 44.64,
+      "msg_start": 45.64
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Brother, please don't stop going. Those feelings you're describing? The anger, the pain? Those are signs you need help.",
+      "audio_dur": 6.59,
+      "typing_start": 53.27,
+      "msg_start": 54.27
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm filled with anger because to me there was no other option. I had to do what was right. And now doing what was right is making me go insane.",
+      "audio_dur": 7.77,
+      "typing_start": 61.36,
+      "msg_start": 62.36
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "No shame in needing a hand. The only shame is letting this eat you up without getting help.",
+      "audio_dur": 5.08,
+      "typing_start": 70.63,
+      "msg_start": 71.63
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I wish I was better at compartmentalizing. I see why people develop nervous disorders and ulcers under this kind of stress.",
+      "audio_dur": 6.76,
+      "typing_start": 77.21,
+      "msg_start": 78.21
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Make sure you document everything. Every time management retaliates, write it down with dates and times. Retaliation is common with whistleblowers.",
+      "audio_dur": 9.13,
+      "typing_start": 85.47,
+      "msg_start": 86.47
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I want my old life back. I know I can't have it. But I hope on the other side of this I'm still me.",
+      "audio_dur": 5.23,
+      "typing_start": 96.1,
+      "msg_start": 97.1
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You did what's right and I applaud you for it. You will grow from this. Don't give up.",
+      "audio_dur": 4.29,
+      "typing_start": 102.83,
+      "msg_start": 103.83
+    },
+    {
+      "id": "msg17",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Thank you. I really needed to hear that.",
+      "audio_dur": 2.26,
+      "typing_start": 108.62,
+      "msg_start": 109.62
+    },
+    {
+      "id": "msg18",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "We have your back. Now go take care of yourself. And please subscribe for more stories like this.",
+      "audio_dur": 5.31,
+      "typing_start": 112.38,
+      "msg_start": 113.38
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "total": 172.18,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I need help. I filed a CA1 for my injury but now I'm wondering if I should have filed a CA2 instead.",
+      "audio_dur": 6.27,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "OK tell me what happened. A CA1 is for a traumatic injury, one specific event. A CA2 is for occupational disease, something that develops over time.",
+      "audio_dur": 10.97,
+      "typing_start": 7.97,
+      "msg_start": 8.97
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Last May I was pulling a heavy Gaylord and got immediate pain in my neck. I told my supervisor and went home. The doctor said it was a strain.",
+      "audio_dur": 7.74,
+      "typing_start": 20.44,
+      "msg_start": 21.44
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That first incident sounds like a classic CA1. One event, one moment, immediate pain. What happened after that?",
+      "audio_dur": 7.3,
+      "typing_start": 29.68,
+      "msg_start": 30.68
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "The pain went away after a few weeks. But months later I was pulling an APC and my left shoulder popped. Pain shot down my arm.",
+      "audio_dur": 7.34,
+      "typing_start": 38.48,
+      "msg_start": 39.48
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That second incident is also a CA1. But here's the thing. If your neck and shoulder got worse over time from repeated heavy lifting, you might also have a CA2 claim for the cumulative damage.",
+      "audio_dur": 12.03,
+      "typing_start": 47.32,
+      "msg_start": 48.32
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My supervisor kept making me lift and pull things even after the doctor put me on light duty restrictions.",
+      "audio_dur": 5.97,
+      "typing_start": 60.85,
+      "msg_start": 61.85
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's a huge problem. Your supervisor violated your medical restrictions. That needs to be documented and reported. Did you tell your union?",
+      "audio_dur": 8.66,
+      "typing_start": 68.32,
+      "msg_start": 69.32
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I told the union but nothing happened. Then two months later EEOC told me my supervisor did the wrong procedure. She should have given me DOL paperwork.",
+      "audio_dur": 8.26,
+      "typing_start": 78.48,
+      "msg_start": 79.48
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Your supervisor was supposed to give you CA1 or CA2 forms and report it to OWCP. That failure to report is a serious issue and it delayed your entire claim.",
+      "audio_dur": 10.97,
+      "typing_start": 88.24,
+      "msg_start": 89.24
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Now I have two bulging discs in my neck and a torn rotator cuff with nerve damage. The doctor says I can't go back to my old job. I'm totally disabled.",
+      "audio_dur": 8.77,
+      "typing_start": 100.71,
+      "msg_start": 101.71
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You need to make sure all of those conditions are accepted on your claim. The bulging discs, the rotator cuff tear, and the nerve damage. If they're not formally accepted, OWCP can deny treatment and compensation for them.",
+      "audio_dur": 12.99,
+      "typing_start": 110.98,
+      "msg_start": 111.98
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I haven't worked in five months and they keep denying me. My claims examiner even deletes my calls from ecomp.",
+      "audio_dur": 6.36,
+      "typing_start": 125.47,
+      "msg_start": 126.47
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Deleting calls from ecomp is a massive red flag. Document every call attempt with screenshots, dates, and times. That could be evidence of obstruction.",
+      "audio_dur": 9.88,
+      "typing_start": 133.33,
+      "msg_start": 134.33
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So what should I do right now?",
+      "audio_dur": 1.88,
+      "typing_start": 144.71,
+      "msg_start": 145.71
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "First, get a federal workers comp representative or attorney. Second, file for reconsideration or appeal the denials. Third, make sure your doctor writes a detailed report connecting all your conditions to the work injuries. And document everything your supervisor and examiner have done. Please subscribe for more OWCP tips.",
+      "audio_dur": 20.59,
+      "typing_start": 148.09,
+      "msg_start": 149.09
+    }
+  ]
+}

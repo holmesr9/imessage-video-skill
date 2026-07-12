@@ -1,0 +1,77 @@
+{
+  "total": 61.31,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Have you heard about the IT guy at the NLRB who caught DOGE accessing their systems?",
+      "audio_dur": 4.99,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Dan Berulis. He discovered that DOGE had accessed agency systems and was moving sensitive data out.",
+      "audio_dur": 6.57,
+      "typing_start": 6.69,
+      "msg_start": 7.69
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Moving data out? Where was it going?",
+      "audio_dur": 2.11,
+      "typing_start": 14.76,
+      "msg_start": 15.76
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's the question everyone is asking. He went to Congress and the Office of Special Counsel with his findings.",
+      "audio_dur": 6.44,
+      "typing_start": 18.37,
+      "msg_start": 19.37
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That takes guts. Whistleblowing against people with that much power.",
+      "audio_dur": 3.43,
+      "typing_start": 26.31,
+      "msg_start": 27.31
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "It does. And the GAO confirmed that the Board's Inspector General is now investigating the allegations about DOGE access to NLRB systems.",
+      "audio_dur": 9.54,
+      "typing_start": 31.24,
+      "msg_start": 32.24
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Do you think anything will actually come of it?",
+      "audio_dur": 2.45,
+      "typing_start": 42.28,
+      "msg_start": 43.28
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "The investigation is active. What matters is that he documented everything and went through proper channels. That's how whistleblower protections work. Subscribe for more whistleblower stories.",
+      "audio_dur": 11.58,
+      "typing_start": 46.23,
+      "msg_start": 47.23
+    }
+  ]
+}

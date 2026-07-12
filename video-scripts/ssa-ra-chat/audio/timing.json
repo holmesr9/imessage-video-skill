@@ -1,0 +1,167 @@
+{
+  "total": 101.6,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So I put in a reasonable accommodation request with SSA for telework.",
+      "audio_dur": 4.31,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Oh wow. What happened?",
+      "audio_dur": 1.45,
+      "typing_start": 6.01,
+      "msg_start": 7.01
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Denied. They offered me headphones or maybe a private office.",
+      "audio_dur": 3.37,
+      "typing_start": 8.96,
+      "msg_start": 9.96
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Headphones? That's their solution?",
+      "audio_dur": 1.88,
+      "typing_start": 13.83,
+      "msg_start": 14.83
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Right? I have anxiety and some other health issues. But honestly, the real reason I need telework is my child.",
+      "audio_dur": 6.08,
+      "typing_start": 17.21,
+      "msg_start": 18.21
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What's going on with your kid?",
+      "audio_dur": 1.49,
+      "typing_start": 24.79,
+      "msg_start": 25.79
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They have some extra challenges, and since we went back to the office full time, things have gotten significantly worse.",
+      "audio_dur": 5.89,
+      "typing_start": 27.78,
+      "msg_start": 28.78
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's tough. But doesn't the RA have to be for you specifically, not family needs?",
+      "audio_dur": 4.67,
+      "typing_start": 35.17,
+      "msg_start": 36.17
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yeah, that's the problem. I know RA requests aren't supposed to cover family situations.",
+      "audio_dur": 5.16,
+      "typing_start": 41.34,
+      "msg_start": 42.34
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Have you looked into FMLA? That's probably your best option here.",
+      "audio_dur": 3.75,
+      "typing_start": 48.0,
+      "msg_start": 49.0
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "FMLA? Really?",
+      "audio_dur": 1.43,
+      "typing_start": 53.25,
+      "msg_start": 54.25
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yeah. Most agencies right now treat telework as the absolute last resort for RA. And it can't be for anyone other than the employee themselves.",
+      "audio_dur": 8.87,
+      "typing_start": 56.18,
+      "msg_start": 57.18
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So even if I push back on the RA, it probably won't work?",
+      "audio_dur": 3.35,
+      "typing_start": 66.55,
+      "msg_start": 67.55
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Honestly? Some people online are saying trying to use your medical situation to justify childcare looks like gaming the system.",
+      "audio_dur": 7.89,
+      "typing_start": 71.4,
+      "msg_start": 72.4
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Wow. I'm not trying to game anything. I just need help.",
+      "audio_dur": 2.75,
+      "typing_start": 80.79,
+      "msg_start": 81.79
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "I know. But that's how the agency sees it. FMLA is the cleaner path. Look into it.",
+      "audio_dur": 5.42,
+      "typing_start": 85.04,
+      "msg_start": 86.04
+    },
+    {
+      "id": "msg17",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "OK, I'll look into FMLA. Thanks for the advice.",
+      "audio_dur": 2.97,
+      "typing_start": 91.96,
+      "msg_start": 92.96
+    },
+    {
+      "id": "msg18",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Of course. Keep me posted.",
+      "audio_dur": 1.71,
+      "typing_start": 96.43,
+      "msg_start": 97.43
+    }
+  ]
+}

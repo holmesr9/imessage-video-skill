@@ -1,0 +1,77 @@
+{
+  "total": 67.95,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Did you hear that DOGE used ChatGPT to decide which federal grants to cancel?",
+      "audio_dur": 4.52,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes. Under oath, DOGE staff admitted they used AI to flag over 100 million dollars in grants for cancellation.",
+      "audio_dur": 7.72,
+      "typing_start": 6.22,
+      "msg_start": 7.22
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They let an AI decide which programs get funded and which ones get cut?",
+      "audio_dur": 3.93,
+      "typing_start": 15.44,
+      "msg_start": 16.44
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's what the testimony showed. No human review of the individual grants. Just AI flagging and leadership approving the cuts.",
+      "audio_dur": 7.81,
+      "typing_start": 20.87,
+      "msg_start": 21.87
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "These are programs that affect real people. Healthcare, research, community services.",
+      "audio_dur": 4.59,
+      "typing_start": 30.18,
+      "msg_start": 31.18
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "And the deposition testimony also revealed they used pressure from the top as a tactic to push RIF decisions through faster.",
+      "audio_dur": 8.09,
+      "typing_start": 36.27,
+      "msg_start": 37.27
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So it's AI making funding decisions and political pressure driving layoffs. How is this legal?",
+      "audio_dur": 5.44,
+      "typing_start": 45.86,
+      "msg_start": 46.86
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Multiple lawsuits are challenging exactly that. The GAO is investigating, and the testimony itself is becoming evidence. This is far from over. Subscribe for updates.",
+      "audio_dur": 11.65,
+      "typing_start": 52.8,
+      "msg_start": 53.8
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "total": 73.52,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My agency denied my reasonable accommodation for episodic telework even though I have FMLA paperwork documenting my condition.",
+      "audio_dur": 8.17,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What reason did they give?",
+      "audio_dur": 1.39,
+      "typing_start": 9.87,
+      "msg_start": 10.87
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They said my position requires in-person work. But here's the ironic part. They approved a 30-day block of temporary telework for a different reason.",
+      "audio_dur": 8.38,
+      "typing_start": 12.76,
+      "msg_start": 13.76
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait. They said you can't telework as an accommodation but then approved 30 days of telework anyway?",
+      "audio_dur": 6.02,
+      "typing_start": 22.64,
+      "msg_start": 23.64
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yes! The 30-day block was for temporary illness or injury. And it was actually more generous than what I asked for. I only wanted telework on days when my symptoms flare up.",
+      "audio_dur": 9.58,
+      "typing_start": 30.16,
+      "msg_start": 31.16
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That completely undermines their denial. If the position can be done remotely for 30 straight days, it can be done remotely on occasional flare days.",
+      "audio_dur": 8.9,
+      "typing_start": 41.24,
+      "msg_start": 42.24
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's exactly what I told them.",
+      "audio_dur": 2.05,
+      "typing_start": 51.64,
+      "msg_start": 52.64
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You need to appeal and cite their own approval as evidence. An agency cannot claim a position requires in-person work and then approve remote work for the same position. That's a textbook inconsistent-position case. Subscribe for more.",
+      "audio_dur": 14.83,
+      "typing_start": 55.19,
+      "msg_start": 56.19
+    }
+  ]
+}

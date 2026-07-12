@@ -1,0 +1,149 @@
+{
+  "total": 118.53,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Girl, I just realized I have 1,800 hours of sick leave banked up.",
+      "audio_dur": 4.1,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait, eighteen hundred? How long have you been saving that?",
+      "audio_dur": 3.14,
+      "typing_start": 5.8,
+      "msg_start": 6.8
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My whole career basically. I've been blessed with no major health issues. No surgeries, nothing.",
+      "audio_dur": 4.99,
+      "typing_start": 10.44,
+      "msg_start": 11.44
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's amazing. So what happens to all that sick leave when you retire?",
+      "audio_dur": 3.84,
+      "typing_start": 16.93,
+      "msg_start": 17.93
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's what I'm trying to figure out. I'm only two years from retirement and I heard sick leave can add time to your service computation date.",
+      "audio_dur": 7.7,
+      "typing_start": 22.27,
+      "msg_start": 23.27
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes! That's real. Unused sick leave gets added to your total creditable service when you retire under FERS.",
+      "audio_dur": 6.59,
+      "typing_start": 31.47,
+      "msg_start": 32.47
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So it actually counts toward my years of service? Like it could bump up my annuity?",
+      "audio_dur": 4.37,
+      "typing_start": 39.56,
+      "msg_start": 40.56
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly. They convert your sick leave hours into months and days of service. It doesn't help you become eligible to retire, but it increases your annuity calculation.",
+      "audio_dur": 10.03,
+      "typing_start": 45.43,
+      "msg_start": 46.43
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Okay so how does the math work? How many hours equals a month?",
+      "audio_dur": 3.43,
+      "typing_start": 56.96,
+      "msg_start": 57.96
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Under FERS it's about 174 hours per month. So 1,800 hours would be roughly 10 extra months of service credit.",
+      "audio_dur": 8.55,
+      "typing_start": 61.89,
+      "msg_start": 62.89
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Ten extra months? That's almost another whole year on my annuity!",
+      "audio_dur": 3.65,
+      "typing_start": 71.94,
+      "msg_start": 72.94
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Exactly. And at one percent per year, that could be a noticeable bump in your monthly check for the rest of your life.",
+      "audio_dur": 6.49,
+      "typing_start": 77.09,
+      "msg_start": 78.09
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So the smart move is to not burn it just because I can?",
+      "audio_dur": 3.16,
+      "typing_start": 85.08,
+      "msg_start": 86.08
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Right. Some people go on a sick leave spree before retirement and it actually costs them money. Every hour you use is an hour that doesn't count toward your annuity.",
+      "audio_dur": 9.75,
+      "typing_start": 89.74,
+      "msg_start": 90.74
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Wow. I'm so glad I asked. I almost started using it for random days off.",
+      "audio_dur": 4.31,
+      "typing_start": 100.99,
+      "msg_start": 101.99
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Save it! That sick leave balance is literally worth thousands of dollars in retirement income. And please subscribe for more tips like this.",
+      "audio_dur": 8.23,
+      "typing_start": 106.8,
+      "msg_start": 107.8
+    }
+  ]
+}

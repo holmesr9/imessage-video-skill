@@ -1,0 +1,77 @@
+{
+  "total": 70.37,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Did you hear that former DOGE staffers are now getting federal AI contracts?",
+      "audio_dur": 4.31,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes. People who worked inside DOGE, saw the systems, made recommendations, and then left to start companies that now sell AI services back to the government.",
+      "audio_dur": 9.96,
+      "typing_start": 6.01,
+      "msg_start": 7.01
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "How is that not a conflict of interest?",
+      "audio_dur": 2.35,
+      "typing_start": 17.47,
+      "msg_start": 18.47
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's the question ethics groups are raising. They had inside access to agency operations, IT systems, and decision-making processes. Now they're monetizing that knowledge.",
+      "audio_dur": 11.39,
+      "typing_start": 21.32,
+      "msg_start": 22.32
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "It's like they wrote the playbook and then sold the solution.",
+      "audio_dur": 3.01,
+      "typing_start": 34.21,
+      "msg_start": 35.21
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "And many of them were never technically government employees. They were special advisors or volunteers, which means the normal cooling-off period rules may not apply.",
+      "audio_dur": 9.83,
+      "typing_start": 38.72,
+      "msg_start": 39.72
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "So there's a loophole?",
+      "audio_dur": 1.56,
+      "typing_start": 50.05,
+      "msg_start": 51.05
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's what investigators are looking into. The revolving door between government access and private contracts is not new, but the speed and scale of this is unprecedented. Subscribe for more updates on DOGE accountability.",
+      "audio_dur": 13.76,
+      "typing_start": 53.11,
+      "msg_start": 54.11
+    }
+  ]
+}

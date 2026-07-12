@@ -1,0 +1,131 @@
+{
+  "total": 127.75,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm a federal budget analyst with a spinal injury and chronic headaches. I requested full-time telework and they denied it.",
+      "audio_dur": 6.91,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What did they offer instead?",
+      "audio_dur": 1.49,
+      "typing_start": 8.61,
+      "msg_start": 9.61
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Situational telework and my existing flex schedule. But my doctor wrote a detailed two-page letter saying the commute and office environment trigger flares lasting weeks.",
+      "audio_dur": 9.66,
+      "typing_start": 11.6,
+      "msg_start": 12.6
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Is your job something you can do from home? Like is it computer-based?",
+      "audio_dur": 3.75,
+      "typing_start": 22.76,
+      "msg_start": 23.76
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yes! It's all computer work. Email and Teams. I even did it remotely during a temporary detail and it worked perfectly.",
+      "audio_dur": 6.81,
+      "typing_start": 28.01,
+      "msg_start": 29.01
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "So the job has already been performed remotely and your doctor says the commute is the barrier. What reason did they give for denying it?",
+      "audio_dur": 7.77,
+      "typing_start": 36.32,
+      "msg_start": 37.32
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They said effective in-person alternatives were available. But they never actually explained what those alternatives would be.",
+      "audio_dur": 6.76,
+      "typing_start": 45.59,
+      "msg_start": 46.59
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's a major problem. They can't just say alternatives exist without identifying them. The interactive process requires them to actually engage with your specific limitations.",
+      "audio_dur": 10.9,
+      "typing_start": 53.85,
+      "msg_start": 54.85
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My direct supervisor even supports full-time telework for me. It's the agency reviewing officials above her who denied it.",
+      "audio_dur": 7.15,
+      "typing_start": 66.25,
+      "msg_start": 67.25
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That gap between your supervisor's support and the agency denial is significant. Document your supervisor's position in writing.",
+      "audio_dur": 7.96,
+      "typing_start": 74.9,
+      "msg_start": 75.9
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I've used up all my leave on days I could have worked from home but couldn't drive to the office. I'm exhausted and intimidated by the whole process.",
+      "audio_dur": 7.7,
+      "typing_start": 84.36,
+      "msg_start": 85.36
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "You have strong grounds. Request reconsideration, look into alternative dispute resolution, or file an EEO complaint. Your leave depletion is evidence that the current arrangement isn't working.",
+      "audio_dur": 12.44,
+      "typing_start": 93.56,
+      "msg_start": 94.56
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I just have to prioritize my health at this point.",
+      "audio_dur": 2.9,
+      "typing_start": 107.5,
+      "msg_start": 108.5
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Absolutely. And get your supervisor's support documented. A remote-capable job, a doctor's letter, and supervisor backing is a strong case. Please subscribe for more federal employee tips.",
+      "audio_dur": 12.35,
+      "typing_start": 111.9,
+      "msg_start": 112.9
+    }
+  ]
+}

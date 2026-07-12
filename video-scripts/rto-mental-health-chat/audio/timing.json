@@ -1,0 +1,131 @@
+{
+  "total": 118.34,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I was on short-term disability for months getting intensive mental health treatment. Now I'm trying to come back and I asked for remote work as an accommodation.",
+      "audio_dur": 8.66,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What kind of work do you do? Is it something you could do from home?",
+      "audio_dur": 3.33,
+      "typing_start": 10.36,
+      "msg_start": 11.36
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Data entry and billing. Everything is on the computer. My team coordinates through Teams and my managers are in different states. There's zero reason to be in the office.",
+      "audio_dur": 9.3,
+      "typing_start": 15.19,
+      "msg_start": 16.19
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "And other people in the same role are already working remotely?",
+      "audio_dur": 3.37,
+      "typing_start": 25.99,
+      "msg_start": 26.99
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yes! Some of them work remote for non-medical reasons. But when I asked for it as an accommodation, they said no.",
+      "audio_dur": 5.99,
+      "typing_start": 30.86,
+      "msg_start": 31.86
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's a red flag. If they allow remote work for convenience but deny it as a medical accommodation, that's potentially discriminatory.",
+      "audio_dur": 8.28,
+      "typing_start": 38.35,
+      "msg_start": 39.35
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "My therapist wrote a letter saying returning to the office creates emotional and psychological risks that could undo my treatment progress.",
+      "audio_dur": 7.64,
+      "typing_start": 48.13,
+      "msg_start": 49.13
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "What was the company's response to that?",
+      "audio_dur": 1.92,
+      "typing_start": 57.27,
+      "msg_start": 58.27
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Nothing for two months. I had to escalate all the way to a corporate VP before anyone even responded. Then they offered me a private office instead.",
+      "audio_dur": 8.49,
+      "typing_start": 60.69,
+      "msg_start": 61.69
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Is a private office available?",
+      "audio_dur": 1.66,
+      "typing_start": 70.68,
+      "msg_start": 71.68
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "No! Every private office is occupied. So they'd have to move someone out, which would make me feel terrible and create tension with coworkers.",
+      "audio_dur": 7.27,
+      "typing_start": 73.84,
+      "msg_start": 74.84
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "So the alternative they proposed is both impractical and doesn't address the limitation your doctor identified. That's not a good faith accommodation.",
+      "audio_dur": 9.07,
+      "typing_start": 82.61,
+      "msg_start": 83.61
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "A disability rights attorney got involved and asked for temporary remote work while the process continues. They still haven't approved it.",
+      "audio_dur": 7.27,
+      "typing_start": 93.18,
+      "msg_start": 94.18
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Keep pushing. The two-month delay, the impractical alternative, and denying what others get for convenience are all strong points. Document everything and don't give up. Subscribe for more accommodation stories.",
+      "audio_dur": 12.89,
+      "typing_start": 101.95,
+      "msg_start": 102.95
+    }
+  ]
+}

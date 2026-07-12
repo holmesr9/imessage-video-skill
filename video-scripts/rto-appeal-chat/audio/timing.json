@@ -1,0 +1,113 @@
+{
+  "total": 108.53,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I just got my telework accommodation approved after fighting for it for over a year. Management denied it and I appealed to the reasonable accommodation committee.",
+      "audio_dur": 9.02,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "And the committee overturned the denial? That's amazing!",
+      "audio_dur": 2.99,
+      "typing_start": 10.72,
+      "msg_start": 11.72
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yes! They granted me 100 percent telework. But here's the thing. The formal memo hasn't reached my management yet.",
+      "audio_dur": 6.59,
+      "typing_start": 15.21,
+      "msg_start": 16.21
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "So do you start teleworking or do you keep going into the office?",
+      "audio_dur": 3.46,
+      "typing_start": 23.3,
+      "msg_start": 24.3
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's exactly my dilemma. The accommodation contact emailed me the decision and the effective date. But without the memo in my supervisor's hands, I'm afraid of getting in trouble.",
+      "audio_dur": 9.92,
+      "typing_start": 28.26,
+      "msg_start": 29.26
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That's a valid concern. If management hasn't received the official paperwork, they could try to discipline you for not reporting onsite.",
+      "audio_dur": 7.77,
+      "typing_start": 39.68,
+      "msg_start": 40.68
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "And going to the office is still physically difficult. My leave is running low and the relationship with management is hostile.",
+      "audio_dur": 6.72,
+      "typing_start": 48.95,
+      "msg_start": 49.95
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Can you get the accommodation contact to send the decision directly to your supervisor? Or at least confirm in writing that you're authorized to begin teleworking?",
+      "audio_dur": 9.37,
+      "typing_start": 57.17,
+      "msg_start": 58.17
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I'm working on that. I just got the committee's concurrence and instructions to modify my telework agreement.",
+      "audio_dur": 5.89,
+      "typing_start": 68.04,
+      "msg_start": 69.04
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Good. Get that modification done as fast as possible. Once the telework agreement is updated, management has to comply.",
+      "audio_dur": 7.64,
+      "typing_start": 75.43,
+      "msg_start": 76.43
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I had to fight every single step of the way. Denial, appeal, waiting, more waiting, and now this administrative gap.",
+      "audio_dur": 6.27,
+      "typing_start": 84.57,
+      "msg_start": 85.57
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "But you won. That matters. Your persistence paid off. For everyone going through this, document everything, appeal every denial, and don't give up. It can be overturned. Please subscribe for more success stories.",
+      "audio_dur": 12.69,
+      "typing_start": 92.34,
+      "msg_start": 93.34
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "total": 64.83,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Did you see that over 36 federal workers who got fired by DOGE are now running for political office?",
+      "audio_dur": 5.85,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Yes! They're turning their experience into political campaigns. Most are Democrats but not all.",
+      "audio_dur": 5.53,
+      "typing_start": 7.55,
+      "msg_start": 8.55
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's actually kind of inspiring. Instead of just accepting it, they're fighting back through the system.",
+      "audio_dur": 5.18,
+      "typing_start": 14.58,
+      "msg_start": 15.58
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "They have firsthand knowledge of how government actually works. They know where the waste really is and where the cuts actually hurt people.",
+      "audio_dur": 7.68,
+      "typing_start": 21.26,
+      "msg_start": 22.26
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I bet they have some powerful stories to tell on the campaign trail.",
+      "audio_dur": 3.41,
+      "typing_start": 30.44,
+      "msg_start": 31.44
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Imagine debating someone and saying I was the person who processed your Social Security claim before they fired me. That's hard to argue against.",
+      "audio_dur": 8.83,
+      "typing_start": 35.35,
+      "msg_start": 36.35
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Do you think any of them will actually win?",
+      "audio_dur": 2.33,
+      "typing_start": 45.68,
+      "msg_start": 46.68
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Some are running in local and state races where federal worker issues resonate. Win or lose, they're changing the conversation about what federal employees actually do. Subscribe for more.",
+      "audio_dur": 11.82,
+      "typing_start": 49.51,
+      "msg_start": 50.51
+    }
+  ]
+}

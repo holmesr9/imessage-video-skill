@@ -1,0 +1,185 @@
+{
+  "total": 118.6,
+  "messages": [
+    {
+      "id": "msg01",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "You're not going to believe what happened with my RA request.",
+      "audio_dur": 3.37,
+      "typing_start": 0.2,
+      "msg_start": 1.2
+    },
+    {
+      "id": "msg02",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Oh no. What did they do now?",
+      "audio_dur": 1.71,
+      "typing_start": 5.07,
+      "msg_start": 6.07
+    },
+    {
+      "id": "msg03",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "All I asked for was permission to use a heating pad at my desk. That's it. A heating pad.",
+      "audio_dur": 5.01,
+      "typing_start": 8.28,
+      "msg_start": 9.28
+    },
+    {
+      "id": "msg04",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Wait, a heating pad? That's your whole request?",
+      "audio_dur": 2.5,
+      "typing_start": 14.79,
+      "msg_start": 15.79
+    },
+    {
+      "id": "msg05",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yes. I had spine surgery and I have degenerative disc disease. The heating pad is for comfort while I sit all day.",
+      "audio_dur": 6.51,
+      "typing_start": 18.79,
+      "msg_start": 19.79
+    },
+    {
+      "id": "msg06",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "That sounds completely reasonable. What's the problem?",
+      "audio_dur": 2.94,
+      "typing_start": 26.8,
+      "msg_start": 27.8
+    },
+    {
+      "id": "msg07",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "They told me I can only use a battery operated one. And I have to provide all the specs for review and approval.",
+      "audio_dur": 5.99,
+      "typing_start": 31.24,
+      "msg_start": 32.24
+    },
+    {
+      "id": "msg08",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Specs? For a heating pad? Like what, the wattage?",
+      "audio_dur": 2.82,
+      "typing_start": 38.73,
+      "msg_start": 39.73
+    },
+    {
+      "id": "msg09",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "I guess! And I'm buying it myself. It doesn't cost the government a single penny.",
+      "audio_dur": 4.25,
+      "typing_start": 43.05,
+      "msg_start": 44.05
+    },
+    {
+      "id": "msg10",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "So you're paying for it out of your own pocket and they still need to approve it?",
+      "audio_dur": 3.9,
+      "typing_start": 48.8,
+      "msg_start": 49.8
+    },
+    {
+      "id": "msg11",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Yep. I found a good one on the FSA Store. I can even get reimbursed through FSAFEDS. Money is not the issue here.",
+      "audio_dur": 6.12,
+      "typing_start": 54.2,
+      "msg_start": 55.2
+    },
+    {
+      "id": "msg12",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Then what is the issue?",
+      "audio_dur": 1.32,
+      "typing_start": 61.82,
+      "msg_start": 62.82
+    },
+    {
+      "id": "msg13",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "The red tape! Why does a battery operated heating pad need approval when people have diffusers, desk lamps, and decorations plugged in everywhere?",
+      "audio_dur": 7.74,
+      "typing_start": 64.64,
+      "msg_start": 65.64
+    },
+    {
+      "id": "msg14",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Oh that's a really good point. Nobody approves desk fans or personal lamps.",
+      "audio_dur": 4.63,
+      "typing_start": 73.88,
+      "msg_start": 74.88
+    },
+    {
+      "id": "msg15",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Exactly! Those use batteries or electricity too. But nobody files paperwork for a desk fan.",
+      "audio_dur": 5.42,
+      "typing_start": 80.01,
+      "msg_start": 81.01
+    },
+    {
+      "id": "msg16",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "It's like they make the RA process so painful on purpose so people just give up.",
+      "audio_dur": 4.93,
+      "typing_start": 86.93,
+      "msg_start": 87.93
+    },
+    {
+      "id": "msg17",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "That's honestly what it feels like. The simplest request turns into a whole production.",
+      "audio_dur": 4.74,
+      "typing_start": 93.36,
+      "msg_start": 94.36
+    },
+    {
+      "id": "msg18",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "I don't know how any fed gets anything approved anymore. The system is broken.",
+      "audio_dur": 4.54,
+      "typing_start": 99.6,
+      "msg_start": 100.6
+    },
+    {
+      "id": "msg19",
+      "voice": "af_jessica",
+      "side": "sent",
+      "text": "Completely broken. If you're a federal employee dealing with this, you're not alone.",
+      "audio_dur": 4.01,
+      "typing_start": 105.64,
+      "msg_start": 106.64
+    },
+    {
+      "id": "msg20",
+      "voice": "af_heart",
+      "side": "received",
+      "text": "Subscribe so you don't miss more stories like this. These need to be heard.",
+      "audio_dur": 3.97,
+      "typing_start": 111.15,
+      "msg_start": 112.15
+    }
+  ]
+}
