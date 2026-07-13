@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-07-12",
+  "checked_at": "2026-07-12T22:55:00Z",
+  "note": "First quality-review run — no prior baseline existed. View/subscriber/watch-hour data unavailable this run due to expired YouTube OAuth refresh token and empty Blotato analytics sync; treat all metric fields below as null placeholders for next run's delta comparison, not real zeros.",
+  "youtube_videos_last_7_days": [
+    {"video_id": "3gQNzFvzL3g", "title": "Can Your Agency Cancel Your Telework Accommodation?", "channel": "FedLifeUnfiltered", "post_date": "2026-07-09", "views": null},
+    {"video_id": "mDqs6YUbWZw", "title": "Probationary Fed Wins 6-Figure Disability Settlement", "channel": "FedLifeUnfiltered", "post_date": "2026-07-09", "views": null},
+    {"video_id": "VDnO4fAgLvg", "title": "15,500 Fed Workers Wait MONTHS for Disability Accommodations", "channel": "FedLifeUnfiltered", "post_date": "2026-07-10", "views": null},
+    {"video_id": "fWjzeYBTOI4", "title": "OPM Wants to Make It Easier to Fire Federal Workers", "channel": "FedLifeUnfiltered", "post_date": "2026-07-10", "views": null},
+    {"video_id": "9ukHqbskIYU", "title": "RTO Mandates vs. ADA Accommodations: What Federal Employees Need to Know", "channel": "TheFederalBenefitsHub", "post_date": "2026-07-12", "note": "wrong channel — flagged", "views": null}
+  ],
+  "total_views": null,
+  "subscribers": null,
+  "watch_hours": null,
+  "monetization_progress": {"subs_target": 1000, "watch_hours_target": 4000},
+  "production_gap_days": ["2026-07-11"],
+  "open_alerts_carried_forward": [
+    "youtube_oauth_refresh_token_invalid_grant",
+    "youtube_channel_mismatch_20260712",
+    "fal_ai_balance_endpoint_404"
+  ]
+}

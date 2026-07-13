@@ -1,45 +1,46 @@
 {
-  "checked_at": "2026-07-09T18:26:58Z",
+  "checked_at": "2026-07-12T00:00:00Z",
   "youtube_api": {
     "status": "auth_expired",
     "quota_remaining_estimate": "unknown",
     "resets_at": "midnight Pacific",
     "action": "re_authorize",
-    "note": "Could not test quota — token refresh itself failed with invalid_grant before a quota-check call could be made. This is the direct YouTube Data API credential (youtube_token.json), not the Blotato YouTube connection. Blotato successfully published to YouTube twice in the last 24h, so scheduled video publishing is currently unaffected."
+    "note": "Refresh token in videos/youtube_token.json still fails with invalid_grant (token expired or revoked) — unchanged since 2026-07-09 check. Could not test quota because no access token could be obtained. This is the direct YouTube Data API credential, not the Blotato YouTube connection. Blotato published to YouTube successfully in the last 24h (1 post), so scheduled video publishing is currently unaffected."
   },
   "fal_ai": {
     "status": "check_failed",
     "balance_usd": null,
     "action": "verify_endpoint",
-    "note": "https://api.fal.ai/v1/billing/balance returned 404 Route not found (tried 2 alternate endpoints too, both 404). The billing API endpoint documented in this monitor script appears to be wrong or deprecated. Could not verify actual credit balance — treat as unknown, not confirmed low."
+    "note": "https://api.fal.ai/v1/billing/balance still returns 404 Route not found (tried 3 alternate endpoints this run: /v1/billing, rest.alpha.fal.ai/billing/balance, fal.ai/api/billing/balance — all failed or returned unrelated pages). The billing API endpoint documented in this monitor is likely wrong/deprecated and needs to be fixed at the source (check fal.ai dashboard docs for the current billing endpoint). Treat balance as unknown, not confirmed low — no action taken on thumbnail generation mode."
   },
   "blotato": {
     "status": "ok",
-    "posts_last_24h": 2,
+    "posts_last_24h": 5,
     "posts_last_24h_by_platform": {
-      "youtube": 2,
-      "facebook": 2,
-      "instagram": 2,
-      "tiktok": 2,
-      "linkedin": 2
+      "youtube": 1,
+      "tiktok": 1,
+      "instagram": 1,
+      "linkedin": 1,
+      "facebook": 1
     },
     "failed_posts": [],
-    "action": "none"
+    "action": "none",
+    "note": "All 5 posts from the RTO/ADA video published successfully around 2026-07-12T14:57-14:58Z. Well under the 10-posts/24h YouTube limit. 3 more posts (FMLA video) scheduled for 2026-07-13T17:00Z. No failed posts to retry."
   },
   "youtube_auth": {
     "status": "expired",
     "action": "CRITICAL_re_authorize",
-    "detail": "invalid_grant: Token has been expired or revoked. Matches the refresh_token in videos/youtube_token.json — likely a 7-day testing-mode OAuth token that lapsed. Robert must re-run the YouTube OAuth consent flow (see videos/youtube_auth.py) to get a new refresh_token."
+    "detail": "invalid_grant: Token has been expired or revoked. Same refresh_token in videos/youtube_token.json as the 2026-07-09 check — still not re-authorized. Robert must re-run the YouTube OAuth consent flow (see videos/youtube_auth.py) to get a new refresh_token. Likely cause: Google Cloud OAuth app still in 'Testing' publishing status, capping refresh tokens at 7 days."
   },
   "disk": {
     "status": "ok",
-    "free_gb": 124.3,
-    "videos_dir_gb": 0.7,
+    "free_gb": 120,
+    "videos_dir_gb": 0.73,
     "action": "none"
   },
   "overall": "RED",
   "alerts": [
-    "CRITICAL: Direct YouTube Data API refresh token (videos/youtube_token.json) is expired/revoked (invalid_grant). Robert must re-authorize via videos/youtube_auth.py. Note: Blotato's YouTube publishing connection is separate and still working (2 posts published successfully in the last 24h).",
-    "fal.ai balance check endpoint (https://api.fal.ai/v1/billing/balance) returned 404 — could not verify credit balance this run. Endpoint may need updating in the monitor script."
+    "CRITICAL (unresolved since 2026-07-09): Direct YouTube Data API refresh token (videos/youtube_token.json) is still expired/revoked (invalid_grant). Robert must re-authorize via videos/youtube_auth.py. Blotato's separate YouTube publishing connection is unaffected and posted successfully today.",
+    "fal.ai balance check endpoint (https://api.fal.ai/v1/billing/balance) still returns 404 across multiple attempted endpoint variants — needs a manual fix to the monitor script once the correct current endpoint is confirmed from fal.ai docs/dashboard."
   ]
 }

@@ -1,12 +1,12 @@
-## 🚨 PRIORITY ALERT — 2026-07-09T18:26:58Z
+## 🚨 PRIORITY ALERT — 2026-07-12 (unresolved since 2026-07-09T18:26:58Z)
 
-**CRITICAL: YouTube Data API OAuth token expired.** The refresh token in `videos/youtube_token.json` failed with `invalid_grant` (token expired or revoked) — this cannot be auto-fixed. Robert needs to re-run `videos/youtube_auth.py` to re-authorize and get a fresh refresh token. Likely cause: the Google Cloud OAuth app is still in "Testing" publishing status, which limits refresh tokens to a 7-day lifetime.
+**CRITICAL: YouTube Data API OAuth token still expired.** The refresh token in `videos/youtube_token.json` still fails with `invalid_grant` (token expired or revoked) — confirmed again on this run, 3 days after first detected. This cannot be auto-fixed. Robert needs to re-run `videos/youtube_auth.py` to re-authorize and get a fresh refresh token. Likely cause: the Google Cloud OAuth app is still in "Testing" publishing status, which limits refresh tokens to a 7-day lifetime.
 
-Note: this only affects the direct YouTube Data API credential used for quota checks / direct API calls. Blotato's own YouTube connection is separate and is still publishing successfully (2 videos posted to YouTube in the last 24h).
+Note: this only affects the direct YouTube Data API credential used for quota checks / direct API calls. Blotato's own YouTube connection is separate and is still publishing successfully (1 video posted to YouTube in the last 24h, well under the 10-posts/24h limit).
 
-**Secondary (non-critical):** fal.ai balance-check endpoint (`https://api.fal.ai/v1/billing/balance`) is returning 404 Not Found. Could not verify fal.ai credit balance this run — worth checking manually and updating the monitor script's endpoint if it's changed.
+**Secondary (non-critical):** fal.ai balance-check endpoint (`https://api.fal.ai/v1/billing/balance`) is still returning 404 Not Found (tried 3 alternate endpoints this run, all failed). Could not verify fal.ai credit balance — worth checking manually and updating the monitor script's endpoint against current fal.ai docs.
 
-See `videos/analytics/rate-limits.json` for full detail. Still unresolved as of this content-research run (2026-07-12) — `rate-limits.json` overall status is still RED.
+See `videos/analytics/rate-limits.json` for full detail. `rate-limits.json` overall status remains RED.
 
 ---
 
